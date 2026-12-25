@@ -1,0 +1,6 @@
+{
+  "name": "School Substitution Tracker",
+  "description": "Centralized school teacher leave and substitution tracker backed by a permanent Google Sheet with public teacher view and protected timetable in-charge admin controls.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
